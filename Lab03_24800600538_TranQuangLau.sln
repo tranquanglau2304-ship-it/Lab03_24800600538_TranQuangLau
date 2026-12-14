@@ -1,8 +1,10 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.12.12405.243 stable
+VisualStudioVersion = 18.12.12405.243
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai01", "Lab03-01\Bai01.csproj", "{6B1D2C4A-7E3F-4A59-9C21-3D5E8F0A1B72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai02", "..\Lab03-02\Lab03-02\Bai02.csproj", "{45692709-C532-3DCD-E281-BDAB080255F3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -14,6 +16,10 @@ Global
 		{6B1D2C4A-7E3F-4A59-9C21-3D5E8F0A1B72}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6B1D2C4A-7E3F-4A59-9C21-3D5E8F0A1B72}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6B1D2C4A-7E3F-4A59-9C21-3D5E8F0A1B72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45692709-C532-3DCD-E281-BDAB080255F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45692709-C532-3DCD-E281-BDAB080255F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45692709-C532-3DCD-E281-BDAB080255F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45692709-C532-3DCD-E281-BDAB080255F3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

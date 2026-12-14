@@ -17,6 +17,7 @@ namespace Lab03_01
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormChinh));
             menuStripChinh = new MenuStrip();
             mnuHeThong = new ToolStripMenuItem();
             mnuQuanLySinhVien = new ToolStripMenuItem();
@@ -39,7 +40,8 @@ namespace Lab03_01
             menuStripChinh.Location = new Point(0, 0);
             menuStripChinh.MdiWindowListItem = mnuCuaSo;
             menuStripChinh.Name = "menuStripChinh";
-            menuStripChinh.Size = new Size(900, 28);
+            menuStripChinh.Padding = new Padding(5, 2, 0, 2);
+            menuStripChinh.Size = new Size(788, 24);
             menuStripChinh.TabIndex = 0;
             menuStripChinh.Text = "menuStripChinh";
             // 
@@ -47,32 +49,35 @@ namespace Lab03_01
             // 
             mnuHeThong.DropDownItems.AddRange(new ToolStripItem[] { mnuQuanLySinhVien, mnuQuanLyKhoaHoc, toolStripSeparator1, mnuThoat });
             mnuHeThong.Name = "mnuHeThong";
-            mnuHeThong.Size = new Size(88, 24);
+            mnuHeThong.Size = new Size(69, 20);
             mnuHeThong.Text = "Hệ thống";
             // 
             // mnuQuanLySinhVien
             // 
+            mnuQuanLySinhVien.Image = (Image)resources.GetObject("mnuQuanLySinhVien.Image");
             mnuQuanLySinhVien.Name = "mnuQuanLySinhVien";
-            mnuQuanLySinhVien.Size = new Size(224, 26);
+            mnuQuanLySinhVien.Size = new Size(184, 26);
             mnuQuanLySinhVien.Text = "Quản lý Sinh viên";
             mnuQuanLySinhVien.Click += mnuQuanLySinhVien_Click;
             // 
             // mnuQuanLyKhoaHoc
             // 
+            mnuQuanLyKhoaHoc.Image = (Image)resources.GetObject("mnuQuanLyKhoaHoc.Image");
             mnuQuanLyKhoaHoc.Name = "mnuQuanLyKhoaHoc";
-            mnuQuanLyKhoaHoc.Size = new Size(224, 26);
+            mnuQuanLyKhoaHoc.Size = new Size(184, 26);
             mnuQuanLyKhoaHoc.Text = "Quản lý Khóa học";
             mnuQuanLyKhoaHoc.Click += mnuQuanLyKhoaHoc_Click;
             // 
             // toolStripSeparator1
             // 
             toolStripSeparator1.Name = "toolStripSeparator1";
-            toolStripSeparator1.Size = new Size(221, 6);
+            toolStripSeparator1.Size = new Size(181, 6);
             // 
             // mnuThoat
             // 
+            mnuThoat.Image = (Image)resources.GetObject("mnuThoat.Image");
             mnuThoat.Name = "mnuThoat";
-            mnuThoat.Size = new Size(224, 26);
+            mnuThoat.Size = new Size(184, 26);
             mnuThoat.Text = "Thoát";
             mnuThoat.Click += mnuThoat_Click;
             // 
@@ -80,50 +85,51 @@ namespace Lab03_01
             // 
             mnuCuaSo.DropDownItems.AddRange(new ToolStripItem[] { mnuSapXepTang, mnuSapXepNgang, mnuSapXepDoc, toolStripSeparator2, mnuDongTatCa });
             mnuCuaSo.Name = "mnuCuaSo";
-            mnuCuaSo.Size = new Size(68, 24);
+            mnuCuaSo.Size = new Size(55, 20);
             mnuCuaSo.Text = "Cửa sổ";
             // 
             // mnuSapXepTang
             // 
             mnuSapXepTang.Name = "mnuSapXepTang";
-            mnuSapXepTang.Size = new Size(224, 26);
+            mnuSapXepTang.Size = new Size(180, 22);
             mnuSapXepTang.Text = "Sắp xếp tầng";
             mnuSapXepTang.Click += mnuSapXepTang_Click;
             // 
             // mnuSapXepNgang
             // 
             mnuSapXepNgang.Name = "mnuSapXepNgang";
-            mnuSapXepNgang.Size = new Size(224, 26);
+            mnuSapXepNgang.Size = new Size(180, 22);
             mnuSapXepNgang.Text = "Sắp xếp ngang";
             mnuSapXepNgang.Click += mnuSapXepNgang_Click;
             // 
             // mnuSapXepDoc
             // 
             mnuSapXepDoc.Name = "mnuSapXepDoc";
-            mnuSapXepDoc.Size = new Size(224, 26);
+            mnuSapXepDoc.Size = new Size(180, 22);
             mnuSapXepDoc.Text = "Sắp xếp dọc";
             mnuSapXepDoc.Click += mnuSapXepDoc_Click;
             // 
             // toolStripSeparator2
             // 
             toolStripSeparator2.Name = "toolStripSeparator2";
-            toolStripSeparator2.Size = new Size(221, 6);
+            toolStripSeparator2.Size = new Size(177, 6);
             // 
             // mnuDongTatCa
             // 
             mnuDongTatCa.Name = "mnuDongTatCa";
-            mnuDongTatCa.Size = new Size(224, 26);
+            mnuDongTatCa.Size = new Size(180, 22);
             mnuDongTatCa.Text = "Đóng tất cả";
             mnuDongTatCa.Click += mnuDongTatCa_Click;
             // 
             // FormChinh
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(900, 600);
+            ClientSize = new Size(788, 450);
             Controls.Add(menuStripChinh);
             IsMdiContainer = true;
             MainMenuStrip = menuStripChinh;
+            Margin = new Padding(3, 2, 3, 2);
             Name = "FormChinh";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Hệ Thống Quản Lý — HUTECH";
